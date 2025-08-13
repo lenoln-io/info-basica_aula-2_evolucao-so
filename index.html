@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistemas Operacionais - Informática Básica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-gradient-to-br from-green-50 to-emerald-100 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b-2 border-green-200">
+      <div class="max-w-7xl mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h1 class="text-2xl font-bold text-green-800">
+              Sistemas Operacionais e Evolução dos Computadores
+            </h1>
+            <p class="text-green-600 text-sm">Informática Básica</p>
+          </div>
+          <div class="flex items-center space-x-4">
+            <div class="bg-green-100 px-4 py-2 rounded-full">
+              <span class="text-green-700 font-medium" id="slideCounter"
+                >1 / 7</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Progress Bar -->
+    <div class="bg-green-200 h-1">
+      <div
+        class="progress-bar bg-green-500 h-full"
+        id="progressBar"
+        style="width: 16.67%"
+      ></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-6 py-8 pb-[6rem]">
+      <!-- Slide 1: Título -->
+      <div class="slide active" id="slide1">
+        <div class="text-center py-16">
+          <div class="mb-8">
+            <div class="inline-block p-6 bg-green-500 rounded-full mb-6">
+              <svg
+                class="w-16 h-16 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"
+                />
+              </svg>
+            </div>
+          </div>
+          <h1 class="text-5xl font-bold text-green-800 mb-4">
+            Sistemas Operacionais
+          </h1>
+          <h2 class="text-2xl text-green-600 mb-8">
+            & Evolução dos Computadores
+          </h2>
+          <div class="bg-white rounded-2xl shadow-lg p-8 max-w-2xl mx-auto">
+            <p class="text-gray-700 text-lg mb-6">
+              Os sistemas operacionais são a base do funcionamento de qualquer
+              dispositivo eletrônico moderno, atuando como intermediários entre
+              o hardware e o usuário. Ao longo da história, eles evoluíram de
+              simples controladores de tarefas para plataformas complexas e
+              versáteis, presentes em computadores, servidores, smartphones e
+              dispositivos embarcados. Conhecer sua evolução, classificações e
+              principais exemplos é essencial para compreender como a tecnologia
+              se desenvolveu e influencia nosso dia a dia.
+            </p>
+            <div
+              class="flex items-center justify-center space-x-8 text-sm text-green-600"
+            >
+              <div class="flex items-center">
+                <svg
+                  class="w-5 h-5 mr-2"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                Interativo
+              </div>
+              <div class="flex items-center">
+                <svg
+                  class="w-5 h-5 mr-2"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
+                  />
+                </svg>
+                Simples
+              </div>
+              <div class="flex items-center">
+                <svg
+                  class="w-5 h-5 mr-2"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"
+                  />
+                </svg>
+                Prático
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2: Evolução Histórica -->
+      <div class="slide" id="slide2">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-green-800 mb-4">
+            Evolução Histórica dos Computadores
+          </h2>
+          <p class="text-xl text-green-600">Uma jornada através do tempo</p>
+        </div>
+
+        <div class="space-y-6">
+          <div
+            class="timeline-item bg-white rounded-2xl shadow-lg p-6 border-l-4 border-green-500"
+          >
+            <div class="flex items-start space-x-6">
+              <div class="bg-green-100 rounded-full p-3 flex-shrink-0">
+                <span class="text-green-700 font-bold text-sm">1940-1955</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  1ª Geração - Válvulas
+                </h3>
+                <div class="grid md:grid-cols-2 gap-4 mb-3">
+                  <div>
+                    <p class="text-gray-600 text-sm mb-2">
+                      <strong>Características:</strong>
+                    </p>
+                    <ul class="text-xs text-gray-600 space-y-1">
+                      <li>• Milhares de válvulas</li>
+                      <li>• Sem sistema operacional</li>
+                      <li>• Programação em linguagem de máquina</li>
+                      <li>• Um usuário por vez</li>
+                    </ul>
+                  </div>
+                  <div class="bg-green-50 p-3 rounded-lg">
+                    <p class="text-sm text-green-700">
+                      <strong>Exemplo:</strong> ENIAC (1946)
+                    </p>
+                    <p class="text-xs text-green-600 mt-1">
+                      Pesava 30 toneladas!
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="timeline-item bg-white rounded-2xl shadow-lg p-6 border-l-4 border-green-400"
+          >
+            <div class="flex items-start space-x-6">
+              <div class="bg-green-100 rounded-full p-3 flex-shrink-0">
+                <span class="text-green-700 font-bold text-sm">1955-1965</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  2ª Geração - Transistores
+                </h3>
+                <div class="grid md:grid-cols-2 gap-4 mb-3">
+                  <div>
+                    <p class="text-gray-600 text-sm mb-2">
+                      <strong>Características:</strong>
+                    </p>
+                    <ul class="text-xs text-gray-600 space-y-1">
+                      <li>• Introdução dos transistores</li>
+                      <li>• Processamento em lote (batch)</li>
+                      <li>• Cartões perfurados</li>
+                      <li>• Primeiros SOs simples</li>
+                    </ul>
+                  </div>
+                  <div class="bg-green-50 p-3 rounded-lg">
+                    <p class="text-sm text-green-700">
+                      <strong>Exemplo:</strong>
+                    </p>
+                    <p class="text-xs text-green-600">
+                      IBM 7094 com FMS (Fortran Monitor System)
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="timeline-item bg-white rounded-2xl shadow-lg p-6 border-l-4 border-green-300"
+          >
+            <div class="flex items-start space-x-6">
+              <div class="bg-green-100 rounded-full p-3 flex-shrink-0">
+                <span class="text-green-700 font-bold text-sm">1965-1980</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  3ª Geração - Circuitos Integrados
+                </h3>
+                <div class="grid md:grid-cols-2 gap-4 mb-3">
+                  <div>
+                    <p class="text-gray-600 text-sm mb-2">
+                      <strong>Características:</strong>
+                    </p>
+                    <ul class="text-xs text-gray-600 space-y-1">
+                      <li>• Multiprogramação</li>
+                      <li>• Time-sharing</li>
+                      <li>• Sistemas interativos</li>
+                      <li>• Linguagens de alto nível</li>
+                    </ul>
+                  </div>
+                  <div class="bg-green-50 p-3 rounded-lg">
+                    <p class="text-sm text-green-700">
+                      <strong>Exemplos:</strong>
+                    </p>
+                    <p class="text-xs text-green-600">
+                      • IBM System/360 com OS/360
+                    </p>
+                    <p class="text-xs text-green-600">
+                      • UNIX (1969) - Bell Labs
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="timeline-item bg-white rounded-2xl shadow-lg p-6 border-l-4 border-green-600"
+          >
+            <div class="flex items-start space-x-6">
+              <div class="bg-green-100 rounded-full p-3 flex-shrink-0">
+                <span class="text-green-700 font-bold text-sm"
+                  >1980-presente</span
+                >
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  4ª Geração - Computadores Pessoais
+                </h3>
+                <div class="grid md:grid-cols-2 gap-4 mb-3">
+                  <div>
+                    <p class="text-gray-600 text-sm mb-2">
+                      <strong>Características:</strong>
+                    </p>
+                    <ul class="text-xs text-gray-600 space-y-1">
+                      <li>• Interface gráfica (GUI)</li>
+                      <li>• Sistemas para PCs</li>
+                      <li>• Redes de computadores</li>
+                      <li>• Internet e World Wide Web</li>
+                    </ul>
+                  </div>
+                  <div class="bg-green-50 p-3 rounded-lg">
+                    <p class="text-sm text-green-700 mb-2">
+                      <strong>Marcos:</strong>
+                    </p>
+                    <div class="text-xs text-green-600 space-y-1">
+                      <p>• 1981: MS-DOS</p>
+                      <p>• 1984: Mac OS (primeira GUI)</p>
+                      <p>• 1991: Linux</p>
+                      <p>• 1995: Windows 95</p>
+                      <p>• 2008: Android</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3: O que são Sistemas Operacionais -->
+      <div class="slide" id="slide3">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-green-800 mb-4">
+            O que são Sistemas Operacionais?
+          </h2>
+          <p class="text-xl text-green-600">O cérebro do seu computador</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 mb-8">
+          <div class="bg-white rounded-2xl shadow-lg p-8">
+            <div class="text-center mb-6">
+              <div class="bg-green-100 rounded-full p-4 inline-block mb-4">
+                <svg
+                  class="w-12 h-12 text-green-600"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3 class="text-2xl font-semibold text-gray-800">Definição</h3>
+            </div>
+            <p class="text-gray-600 text-center">
+              Software fundamental que gerencia todos os recursos do computador
+              e serve como ponte entre o usuário e o hardware.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-lg p-8">
+            <div class="text-center mb-6">
+              <div class="bg-green-100 rounded-full p-4 inline-block mb-4">
+                <svg
+                  class="w-12 h-12 text-green-600"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                  />
+                </svg>
+              </div>
+              <h3 class="text-2xl font-semibold text-gray-800">Analogia</h3>
+            </div>
+            <p class="text-gray-600 text-center">
+              Como um maestro de orquestra, coordena todos os "músicos"
+              (programas) para criar uma "sinfonia" harmoniosa.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+          <h3 class="text-2xl font-semibold text-gray-800 mb-6 text-center">
+            Principais Funções
+          </h3>
+          <div class="grid md:grid-cols-4 gap-6">
+            <div class="text-center">
+              <div class="bg-green-100 rounded-full p-4 inline-block mb-3">
+                <svg
+                  class="w-8 h-8 text-green-600"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"
+                  />
+                </svg>
+              </div>
+              <h4 class="font-semibold text-gray-800">Gerenciar Hardware</h4>
+              <p class="text-sm text-gray-600 mt-2">
+                CPU, memória, dispositivos
+              </p>
+            </div>
+            <div class="text-center">
+              <div class="bg-green-100 rounded-full p-4 inline-block mb-3">
+                <svg
+                  class="w-8 h-8 text-green-600"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z M4 5a2 2 0 012-2v6a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h0zm.707 5.707a1 1 0 00-1.414-1.414L2 10.586l1.293 1.293a1 1 0 001.414 0zm9 .293a1 1 0 011.414 1.414L16.414 13l-1.293-1.293a1 1 0 010-1.414zm-7.414 2a1 1 0 111.414 1.414L6.414 15l1.293-1.293z"
+                  />
+                </svg>
+              </div>
+              <h4 class="font-semibold text-gray-800">Executar Programas</h4>
+              <p class="text-sm text-gray-600 mt-2">Aplicativos e processos</p>
+            </div>
+            <div class="text-center">
+              <div class="bg-green-100 rounded-full p-4 inline-block mb-3">
+                <svg
+                  class="w-8 h-8 text-green-600"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path d="M5 4a2 2 0 012-2h6a2 2 0 012 2v14l-5-2.5L5 18V4z" />
+                </svg>
+              </div>
+              <h4 class="font-semibold text-gray-800">Gerenciar Arquivos</h4>
+              <p class="text-sm text-gray-600 mt-2">Organização e acesso</p>
+            </div>
+            <div class="text-center">
+              <div class="bg-green-100 rounded-full p-4 inline-block mb-3">
+                <svg
+                  class="w-8 h-8 text-green-600"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-6-3a2 2 0 11-4 0 2 2 0 014 0zm-2 4a5 5 0 00-4.546 2.916A5.986 5.986 0 0010 16a5.986 5.986 0 004.546-2.084A5 5 0 0010 11z"
+                  />
+                </svg>
+              </div>
+              <h4 class="font-semibold text-gray-800">Interface com Usuário</h4>
+              <p class="text-sm text-gray-600 mt-2">Comunicação amigável</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4: Classificação dos Sistemas Operacionais -->
+      <div class="slide" id="slide4">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-green-800 mb-4">
+            Classificação dos Sistemas Operacionais
+          </h2>
+          <p class="text-xl text-green-600">
+            Diferentes tipos para diferentes necessidades
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-green-100 rounded-full p-3 inline-block mb-4">
+              👥
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-3">
+              Por Número de Usuários
+            </h3>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Monousuário</h4>
+                <p class="text-sm text-gray-600">
+                  Um usuário por vez (ex: MS-DOS)
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Multiusuário</h4>
+                <p class="text-sm text-gray-600">
+                  Vários usuários simultâneos (ex: Linux, Windows Server)
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-green-100 rounded-full p-3 inline-block mb-4">
+              🤹🏽
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-3">
+              Por Número de Tarefas
+            </h3>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Monotarefa</h4>
+                <p class="text-sm text-gray-600">
+                  Uma tarefa por vez (ex: MS-DOS)
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Multitarefa</h4>
+                <p class="text-sm text-gray-600">
+                  Várias tarefas simultâneas (ex: Windows, macOS)
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-green-100 rounded-full p-3 inline-block mb-4">
+              ⚙️
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-3">
+              Por Processamento
+            </h3>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Batch (Lote)</h4>
+                <p class="text-sm text-gray-600">Processa grupos de tarefas</p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Tempo Real</h4>
+                <p class="text-sm text-gray-600">
+                  Resposta imediata (sistemas críticos)
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Interativo</h4>
+                <p class="text-sm text-gray-600">
+                  Interação direta com usuário
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-green-100 rounded-full p-3 inline-block mb-4">
+              🏛️
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-3">
+              Por Arquitetura do Processador
+            </h3>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">32 bits</h4>
+                <p class="text-sm text-gray-600">
+                  Processa dados em blocos de 32 bits
+                </p>
+                <p class="text-sm text-gray-600">Limite de 4GB de RAM</p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">64 bits</h4>
+                <p class="text-sm text-gray-600">
+                  Processa dados em blocos de 64 bits
+                </p>
+                <p class="text-sm text-gray-600">
+                  Suporte a mais de 4GB de RAM
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-green-100 rounded-full p-3 inline-block mb-4">
+              🖼️
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-3">
+              Por Interface
+            </h3>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">
+                  CLI (Linha de Comando)
+                </h4>
+                <p class="text-sm text-gray-600">
+                  Comandos de texto (ex: Terminal Linux)
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">
+                  GUI (Interface Gráfica)
+                </h4>
+                <p class="text-sm text-gray-600">
+                  Janelas, ícones, mouse (ex: Windows, macOS)
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">
+                  Interface por toque
+                </h4>
+                <p class="text-sm text-gray-600">
+                  Gestos em tela sensível ao toque (ex: Android, iOS)
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-green-100 rounded-full p-3 inline-block mb-4">
+              🎯
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-3">
+              Por Finalidade
+            </h3>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">
+                  Desktop/Workstation
+                </h4>
+                <p class="text-sm text-gray-600">
+                  Computadores pessoais e estações de trabalho
+                </p>
+                <p class="text-sm text-gray-600">
+                  Exemplos: Windows 10/11, macOS, Ubuntu
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Servidor</h4>
+                <p class="text-sm text-gray-600">Gerenciar recursos de rede</p>
+                <p class="text-sm text-gray-600">
+                  Alta disponibilidade e segurança
+                </p>
+                <p class="text-sm text-gray-600">
+                  Exemplos: Windows Server, Linux Server, UNIX
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Móvel</h4>
+                <p class="text-sm text-gray-600">Smartphones e tablets</p>
+                <p class="text-sm text-gray-600">
+                  Otimizado para bateria e toque
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Embarcado</h4>
+                <p class="text-sm text-gray-600">
+                  Dispositivos específicos (roteadores, TVs, aviões)
+                </p>
+                <p class="text-sm text-gray-600">Recursos limitados</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 5: Principais Sistemas Operacionais Atuais -->
+      <div class="slide" id="slide5">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-green-800 mb-4">
+            Principais Sistemas Operacionais Atuais
+          </h2>
+          <p class="text-xl text-green-600">Os mais utilizados no mundo</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="text-center mb-4">
+              <div class="bg-blue-100 rounded-full p-4 inline-block mb-3">
+                <span class="text-2xl">🪟</span>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-800">
+                Microsoft Windows
+              </h3>
+            </div>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Participação:</strong> ~75% dos desktops
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm"><strong>Versões:</strong> Windows 10, 11</p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Características:</strong> Interface amigável,
+                  compatibilidade
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Uso:</strong> Escritórios, jogos, uso doméstico
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="text-center mb-4">
+              <div class="bg-gray-100 rounded-full p-4 inline-block mb-3">
+                <span class="text-2xl">🍎</span>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-800">macOS</h3>
+            </div>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Participação:</strong> ~15% dos desktops
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Versões:</strong> Monterey, Ventura, Sonoma
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Características:</strong> Design elegante, segurança
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Uso:</strong> Design, desenvolvimento, criatividade
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="text-center mb-4">
+              <div class="bg-orange-100 rounded-full p-4 inline-block mb-3">
+                <span class="text-2xl">🐧</span>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-800">Linux</h3>
+            </div>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Participação:</strong> ~3% desktops, 90% servidores
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Distribuições:</strong> Ubuntu, Fedora, Debian
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Características:</strong> Código aberto, gratuito
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Uso:</strong> Servidores, desenvolvimento, segurança
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 bg-white rounded-2xl shadow-lg p-6">
+          <h3 class="text-xl font-semibold text-gray-800 mb-4 text-center">
+            Sistemas Móveis
+          </h3>
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-green-50 p-4 rounded-lg">
+              <div class="flex items-center mb-2">
+                <span class="text-2xl mr-3">📱</span>
+                <h4 class="font-semibold text-gray-800">Android (Google)</h4>
+              </div>
+              <p class="text-sm text-gray-600">~70% do mercado móvel mundial</p>
+              <p class="text-sm text-gray-600">
+                Baseado em Linux, código aberto
+              </p>
+            </div>
+            <div class="bg-green-50 p-4 rounded-lg">
+              <div class="flex items-center mb-2">
+                <span class="text-2xl mr-3">📱</span>
+                <h4 class="font-semibold text-gray-800">iOS (Apple)</h4>
+              </div>
+              <p class="text-sm text-gray-600">~25% do mercado móvel mundial</p>
+              <p class="text-sm text-gray-600">
+                Exclusivo para dispositivos Apple
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 6: Tipos de Sistemas Operacionais -->
+      <div class="slide" id="slide6">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-green-800 mb-4">
+            Tipos de Sistemas Operacionais
+          </h2>
+          <p class="text-xl text-green-600">
+            Para cada dispositivo, um sistema específico
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-green-100 rounded-full p-4 inline-block mb-4">
+              <span class="text-3xl">💻</span>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">
+              Desktop/Laptop
+            </h3>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Características</h4>
+                <p class="text-sm text-gray-600">
+                  Interface gráfica rica, multitarefa avançada
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Exemplos</h4>
+                <p class="text-sm text-gray-600">
+                  Windows 11, macOS Sonoma, Ubuntu
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Uso</h4>
+                <p class="text-sm text-gray-600">
+                  Trabalho, estudos, entretenimento
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-green-100 rounded-full p-4 inline-block mb-4">
+              <span class="text-3xl">🖥️</span>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">Servidores</h3>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Características</h4>
+                <p class="text-sm text-gray-600">
+                  Alta disponibilidade, multiusuário
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Exemplos</h4>
+                <p class="text-sm text-gray-600">
+                  Windows Server, Linux (CentOS, RHEL)
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Uso</h4>
+                <p class="text-sm text-gray-600">
+                  Sites, bancos de dados, aplicações
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-green-100 rounded-full p-4 inline-block mb-4">
+              <span class="text-3xl">📱</span>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">Móveis</h3>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Características</h4>
+                <p class="text-sm text-gray-600">
+                  Touch, economia de bateria, portabilidade
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Exemplos</h4>
+                <p class="text-sm text-gray-600">Android, iOS, HarmonyOS</p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Uso</h4>
+                <p class="text-sm text-gray-600">
+                  Comunicação, apps, mobilidade
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-hover bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-green-100 rounded-full p-4 inline-block mb-4">
+              <span class="text-3xl">🔧</span>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">Embarcados</h3>
+            <div class="space-y-3">
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Características</h4>
+                <p class="text-sm text-gray-600">
+                  Específicos, tempo real, recursos limitados
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Exemplos</h4>
+                <p class="text-sm text-gray-600">
+                  FreeRTOS, Embedded Linux, QNX
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <h4 class="font-semibold text-green-800">Uso</h4>
+                <p class="text-sm text-gray-600">
+                  IoT, carros, eletrodomésticos
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="mt-8 bg-gradient-to-r from-green-500 to-emerald-600 rounded-2xl shadow-lg p-8 text-white text-center"
+        >
+          <h3 class="text-2xl font-bold mb-4">🎯 Resumo da Aula</h3>
+          <div class="grid md:grid-cols-4 gap-4 text-sm">
+            <div class="bg-white bg-opacity-20 rounded-lg p-3">
+              <h4 class="font-semibold mb-2">Evolução</h4>
+              <p>4 gerações de computadores</p>
+            </div>
+            <div class="bg-white bg-opacity-20 rounded-lg p-3">
+              <h4 class="font-semibold mb-2">Classificação</h4>
+              <p>Usuários, tarefas, processamento</p>
+            </div>
+            <div class="bg-white bg-opacity-20 rounded-lg p-3">
+              <h4 class="font-semibold mb-2">Principais SOs</h4>
+              <p>Windows, macOS, Linux</p>
+            </div>
+            <div class="bg-white bg-opacity-20 rounded-lg p-3">
+              <h4 class="font-semibold mb-2">Tipos</h4>
+              <p>Desktop, servidor, móvel, embarcado</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 7: Trabalho em Grupo -->
+      <div class="slide" id="slide7">
+        <div class="text-center mb-8">
+          <h2 class="text-4xl font-bold text-green-800 mb-4">
+            📚 TRABALHO EM GRUPO
+          </h2>
+          <p class="text-xl text-green-600">
+            Pesquisa Dirigida - Comparação de SOs e Distribuições Linux
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+          <div class="bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-green-100 rounded-full p-3 inline-block mb-4">
+              <svg
+                class="w-8 h-8 text-green-600"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">
+              Instruções Gerais
+            </h3>
+            <div class="space-y-3">
+              <div class="bg-red-50 p-3 rounded-lg border-l-4 border-red-400">
+                <p class="text-sm font-semibold text-red-700">
+                  📅 Prazo: 27/08/2025
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Formato:</strong> Apresentação 10 min + Relatório
+                </p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm"><strong>Grupos:</strong> Duplas</p>
+              </div>
+              <div class="bg-green-50 p-3 rounded-lg">
+                <p class="text-sm">
+                  <strong>Entrega:</strong> Slide simples + Relatório escrito
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-green-100 rounded-full p-3 inline-block mb-4">
+              <svg
+                class="w-8 h-8 text-green-600"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">
+              Temas Disponíveis
+            </h3>
+            <div class="grid grid-cols-2 gap-2 text-sm">
+              <div class="bg-green-50 p-2 rounded text-center">Ubuntu</div>
+              <div class="bg-green-50 p-2 rounded text-center">Fedora</div>
+              <div class="bg-green-50 p-2 rounded text-center">Debian</div>
+              <div class="bg-green-50 p-2 rounded text-center">Linux Mint</div>
+              <div class="bg-green-50 p-2 rounded text-center">CentOS</div>
+              <div class="bg-green-50 p-2 rounded text-center">Arch Linux</div>
+              <div class="bg-blue-50 p-2 rounded text-center">
+                Windows vs Linux
+              </div>
+              <div class="bg-blue-50 p-2 rounded text-center">
+                macOS vs Windows
+              </div>
+              <div class="bg-blue-50 p-2 rounded text-center">
+                Android vs iOS
+              </div>
+              <div class="bg-blue-50 p-2 rounded text-center">
+                Windows vs Chrome OS
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg p-6 mb-6">
+          <h3 class="text-xl font-semibold text-gray-800 mb-4 text-center">
+            🔍 O que pesquisar?
+          </h3>
+          <div class="grid md:grid-cols-4 gap-4">
+            <div class="text-center">
+              <div class="bg-green-100 rounded-full p-3 inline-block mb-2">
+                <svg
+                  class="w-6 h-6 text-green-600"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"
+                  />
+                </svg>
+              </div>
+              <h4 class="font-semibold text-gray-800 text-sm">Público-alvo</h4>
+              <p class="text-xs text-gray-600 mt-1">Para quem é indicado?</p>
+            </div>
+            <div class="text-center">
+              <div class="bg-green-100 rounded-full p-3 inline-block mb-2">
+                <svg
+                  class="w-6 h-6 text-green-600"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h4 class="font-semibold text-gray-800 text-sm">
+                Características
+              </h4>
+              <p class="text-xs text-gray-600 mt-1">Principais recursos</p>
+            </div>
+            <div class="text-center">
+              <div class="bg-green-100 rounded-full p-3 inline-block mb-2">
+                <svg
+                  class="w-6 h-6 text-green-600"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z"
+                  />
+                </svg>
+              </div>
+              <h4 class="font-semibold text-gray-800 text-sm">Interface</h4>
+              <p class="text-xs text-gray-600 mt-1">Como é a aparência?</p>
+            </div>
+            <div class="text-center">
+              <div class="bg-green-100 rounded-full p-3 inline-block mb-2">
+                <svg
+                  class="w-6 h-6 text-green-600"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z M4 5a2 2 0 012-2v6a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h0z"
+                  />
+                </svg>
+              </div>
+              <h4 class="font-semibold text-gray-800 text-sm">
+                Prós e Contras
+              </h4>
+              <p class="text-xs text-gray-600 mt-1">Vantagens e limitações</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-blue-100 rounded-full p-3 inline-block mb-4">
+              <svg
+                class="w-8 h-8 text-blue-600"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z M4 5a2 2 0 012-2v6a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h0z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-800 mb-3">
+              🎤 Estrutura da Apresentação (10 min)
+            </h3>
+            <div class="space-y-2 text-sm">
+              <div class="flex justify-between bg-green-50 p-2 rounded">
+                <span><strong>1. Introdução</strong></span>
+                <span class="text-green-600">2 min</span>
+              </div>
+              <div class="flex justify-between bg-green-50 p-2 rounded">
+                <span><strong>2. Características Técnicas</strong></span>
+                <span class="text-green-600">3 min</span>
+              </div>
+              <div class="flex justify-between bg-green-50 p-2 rounded">
+                <span><strong>3. Vantagens e Desvantagens</strong></span>
+                <span class="text-green-600">3 min</span>
+              </div>
+              <div class="flex justify-between bg-green-50 p-2 rounded">
+                <span><strong>4. Aplicações Práticas</strong></span>
+                <span class="text-green-600">2 min</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-lg p-6">
+            <div class="bg-orange-100 rounded-full p-3 inline-block mb-4">
+              <svg
+                class="w-8 h-8 text-orange-600"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z M4 5a2 2 0 012-2v6a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h0z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-800 mb-3">
+              📄 Relatório Escrito
+            </h3>
+            <div class="space-y-2 text-sm">
+              <div class="bg-orange-50 p-2 rounded">
+                <strong>Extensão:</strong> Mínimo 5 páginas
+              </div>
+              <div class="bg-orange-50 p-2 rounded">
+                <strong>Formato:</strong> Arial 12, espaçamento 1,5
+              </div>
+              <div class="bg-orange-50 p-2 rounded">
+                <strong>Estrutura:</strong>
+                <ul class="text-xs mt-1 ml-4 list-disc">
+                  <li>Capa com nomes</li>
+                  <li>Introdução</li>
+                  <li>Desenvolvimento</li>
+                  <li>Conclusão</li>
+                  <li>Referências</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Navigation -->
+    <div class="fixed bottom-6 left-1/2 transform -translate-x-1/2">
+      <div
+        class="bg-white rounded-full shadow-lg px-6 py-3 flex items-center space-x-4"
+      >
+        <button
+          onclick="previousSlide()"
+          id="prevBtn"
+          class="bg-green-500 hover:bg-green-600 text-white rounded-full p-2 transition-colors"
+        >
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+            <path
+              fill-rule="evenodd"
+              d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z"
+              clip-rule="evenodd"
+            />
+          </svg>
+        </button>
+
+        <div class="flex space-x-2">
+          <button
+            onclick="goToSlide(1)"
+            class="slide-dot w-3 h-3 rounded-full bg-green-500 transition-colors"
+          ></button>
+          <button
+            onclick="goToSlide(2)"
+            class="slide-dot w-3 h-3 rounded-full bg-gray-300 transition-colors"
+          ></button>
+          <button
+            onclick="goToSlide(3)"
+            class="slide-dot w-3 h-3 rounded-full bg-gray-300 transition-colors"
+          ></button>
+          <button
+            onclick="goToSlide(4)"
+            class="slide-dot w-3 h-3 rounded-full bg-gray-300 transition-colors"
+          ></button>
+          <button
+            onclick="goToSlide(5)"
+            class="slide-dot w-3 h-3 rounded-full bg-gray-300 transition-colors"
+          ></button>
+          <button
+            onclick="goToSlide(6)"
+            class="slide-dot w-3 h-3 rounded-full bg-gray-300 transition-colors"
+          ></button>
+          <button
+            onclick="goToSlide(7)"
+            class="slide-dot w-3 h-3 rounded-full bg-gray-300 transition-colors"
+          ></button>
+        </div>
+
+        <button
+          onclick="nextSlide()"
+          id="nextBtn"
+          class="bg-green-500 hover:bg-green-600 text-white rounded-full p-2 transition-colors"
+        >
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+            <path
+              fill-rule="evenodd"
+              d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+              clip-rule="evenodd"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
